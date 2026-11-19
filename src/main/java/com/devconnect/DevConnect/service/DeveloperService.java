@@ -22,15 +22,20 @@ public interface DeveloperService {
      */
     List<Developer> getDeveloperBySkill(String skill);
 
-    /*
-    Create a new Developer Profile
+    /**
+     * Creates a new developer profile.
      */
     Developer createDeveloper(Developer developer);
 
-    /*
-    Update the complete Developer Profile
+    /**
+     * Replaces an existing developer profile.
      */
-    Developer replaceDeveloper(Long id, Developer developer);
+    Developer updateDeveloper(Long id, Developer developer);
+
+    /**
+     * Deletes a developer profile by ID.
+     */
+    void deleteDeveloper(Long id);
 
     /*
     Partially update a developer profile
